@@ -1,0 +1,53 @@
+<div class="filter-panel">
+
+    <div class="search-box">
+
+      <input
+    type="text"
+    placeholder="Search by Applicant / Loan ID"
+    [value]="searchText()"
+    (input)="updateSearchText($event)">
+
+    </div>
+
+    <div>
+
+        <select [value]="loanType()" (change)="updateSelection($event, 'loanType')">
+
+            <option value="All">All Loan Types</option>
+            <option value="Home">Home</option>
+            <option value="Personal">Personal</option>
+            <option value="Business">Business</option>
+
+        </select>
+
+    </div>
+
+    <div>
+
+        <select [value]="status()" (change)="updateSelection($event, 'status')">
+
+            <option value="All">All Status</option>
+            <option value="Pending">Pending</option>
+            <option value="Under Review">Under Review</option>
+            <option value="Approved">Approved</option>
+            <option value="Rejected">Rejected</option>
+
+        </select>
+
+    </div>
+
+    <div>
+
+        <select [value]="sortBy()" (change)="updateSelection($event, 'sortBy')">
+
+            <option value="DateDesc">Applied Date: Newest</option>
+            <option value="DateAsc">Applied Date: Oldest</option>
+            <option value="AmountDesc">Loan Amount: Highest</option>
+            <option value="AmountAsc">Loan Amount: Lowest</option>
+
+        </select>
+
+    </div>
+
+</div>

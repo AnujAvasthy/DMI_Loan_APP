@@ -1,0 +1,138 @@
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.summary-card {
+  border-radius: 22px;
+  color: #ffffff;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+}
+
+.summary-card::before {
+  content: '';
+  position: absolute;
+  right: -24px;
+  top: -24px;
+  width: 110px;
+  height: 110px;
+  opacity: 0.15;
+  border-radius: 50%;
+}
+
+.applications {
+  background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+}
+
+.applications::before {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.amount {
+  background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 100%);
+}
+
+.amount::before {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.approval {
+  background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+}
+
+.approval::before {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.title {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.value {
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.summary-card.green::before {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.summary-card.blue {
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
+}
+
+.summary-card.blue::before {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.summary-card.black {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+}
+
+.summary-card.black::before {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.summary-card.red {
+  background: linear-gradient(135deg, #be123c 0%, #ef4444 100%);
+}
+
+.summary-card.red::before {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.card-body {
+  display: grid;
+  gap: 12px;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.item-label {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.item-value {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,51 @@
+.status-chip{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-width:120px;
+
+    padding:6px 14px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.pending{
+
+    color:#b45309;
+
+    background:#fef3c7;
+
+}
+
+.review{
+
+    color:#1d4ed8;
+
+    background:#dbeafe;
+
+}
+
+.approved{
+
+    color:#15803d;
+
+    background:#dcfce7;
+
+}
+
+.rejected{
+
+    color:#b91c1c;
+
+    background:#fee2e2;
+
+}

@@ -1,0 +1,41 @@
+<div class="dashboard">
+
+  <app-summary-strip
+    [totalApplications]="summary().totalApplications"
+    [totalAmount]="summary().totalAmount"
+    [approvalRate]="summary().approvalRate">
+  </app-summary-strip>
+
+  <section class="lead-panel">
+    <div class="lead-header">
+      <div class="lead-heading">Leads ({{ filteredLoans().length }})</div>
+      <div class="lead-actions">
+        <button class="btn btn-tertiary" type="button" (click)="toggleFilter()">Apply Filter</button>
+        <button class="icon-btn" type="button" aria-label="Filter"><span>☰</span></button>
+        <button class="icon-btn" type="button" aria-label="Calendar"><span>📅</span></button>
+        <button class="icon-btn" type="button" aria-label="Download"><span>⬇</span></button>
+      </div>
+    </div>
+
+    @if(isFilterOpen()){
+      <div class="filter-panel-wrapper">
+        <app-filter-panel
+          [(searchText)]="searchText"
+          [(loanType)]="selectedLoanType"
+          [(status)]="selectedStatus"
+          [(sortBy)]="sortBy">
+        </app-filter-panel>
+      </div>
+    }
+  </section>
+
+  <app-application-list [loans]="filteredLoans()" (viewLoan)="openLoanDetails($event)"></app-application-list>
+
+  @if(isDrawerOpen()){
+    <app-application-detail
+      [loan]="selectedLoan()!"
+      (closeDrawer)="closeDrawer()">
+    </app-application-detail>
+  }
+
+</div>

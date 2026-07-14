@@ -1,0 +1,10 @@
+<span
+    class="status-chip"
+    [class.pending]="status() === 'Pending'"
+    [class.review]="status() === 'Under Review'"
+    [class.approved]="status() === 'Approved'"
+    [class.rejected]="status() === 'Rejected'">
+
+    {{ status() }}
+
+</span>

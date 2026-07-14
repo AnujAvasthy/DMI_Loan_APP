@@ -1,0 +1,167 @@
+[
+  {
+    "id": "LA-2025-0001",
+    "applicantName": "Priya Sharma",
+    "loanType": "Home",
+    "amount": 4500000,
+    "status": "Approved",
+    "appliedDate": "2025-01-05",
+    "creditScore": 785,
+    "assignedTo": "Rahul Menon",
+    "remarks": "All documents verified."
+  },
+  {
+    "id": "LA-2025-0002",
+    "applicantName": "Amit Verma",
+    "loanType": "Personal",
+    "amount": 650000,
+    "status": "Pending",
+    "appliedDate": "2025-01-08",
+    "creditScore": 712,
+    "assignedTo": "Neha Singh",
+    "remarks": "Bank statement pending."
+  },
+  {
+    "id": "LA-2025-0003",
+    "applicantName": "Rohit Singh",
+    "loanType": "Business",
+    "amount": 12000000,
+    "status": "Under Review",
+    "appliedDate": "2025-01-10",
+    "creditScore": 735,
+    "assignedTo": "Vikas Sharma",
+    "remarks": "Financial verification in progress."
+  },
+  {
+    "id": "LA-2025-0004",
+    "applicantName": "Sneha Kapoor",
+    "loanType": "Home",
+    "amount": 8500000,
+    "status": "Rejected",
+    "appliedDate": "2025-01-12",
+    "creditScore": 620,
+    "assignedTo": "Rahul Menon",
+    "remarks": "Low credit score."
+  },
+  {
+    "id": "LA-2025-0005",
+    "applicantName": "Karan Malhotra",
+    "loanType": "Business",
+    "amount": 15000000,
+    "status": "Approved",
+    "appliedDate": "2025-01-15",
+    "creditScore": 810,
+    "assignedTo": "Anita Roy",
+    "remarks": "Loan approved."
+  },
+  {
+    "id": "LA-2025-0006",
+    "applicantName": "Pooja Gupta",
+    "loanType": "Personal",
+    "amount": 980000,
+    "status": "Pending",
+    "appliedDate": "2025-01-18",
+    "creditScore": 690,
+    "assignedTo": "Anita Roy",
+    "remarks": "Waiting for salary slips."
+  },
+  {
+    "id": "LA-2025-0007",
+    "applicantName": "Arjun Mehta",
+    "loanType": "Home",
+    "amount": 9200000,
+    "status": "Approved",
+    "appliedDate": "2025-01-20",
+    "creditScore": 795,
+    "assignedTo": "Neha Singh",
+    "remarks": "Approved successfully."
+  },
+  {
+    "id": "LA-2025-0008",
+    "applicantName": "Riya Jain",
+    "loanType": "Business",
+    "amount": 11000000,
+    "status": "Under Review",
+    "appliedDate": "2025-01-22",
+    "creditScore": 740,
+    "assignedTo": "Vikas Sharma",
+    "remarks": "Business valuation pending."
+  },
+  {
+    "id": "LA-2025-0009",
+    "applicantName": "Vivek Sharma",
+    "loanType": "Personal",
+    "amount": 500000,
+    "status": "Rejected",
+    "appliedDate": "2025-01-24",
+    "creditScore": 605,
+    "assignedTo": "Rahul Menon",
+    "remarks": "Income criteria not met."
+  },
+  {
+    "id": "LA-2025-0010",
+    "applicantName": "Nidhi Verma",
+    "loanType": "Home",
+    "amount": 6700000,
+    "status": "Pending",
+    "appliedDate": "2025-01-25",
+    "creditScore": 720,
+    "assignedTo": "Anita Roy",
+    "remarks": "Property verification pending."
+  },
+  {
+    "id": "LA-2025-0011",
+    "applicantName": "Harsh Patel",
+    "loanType": "Business",
+    "amount": 20000000,
+    "status": "Approved",
+    "appliedDate": "2025-01-26",
+    "creditScore": 830,
+    "assignedTo": "Rahul Menon",
+    "remarks": "High-value customer."
+  },
+  {
+    "id": "LA-2025-0012",
+    "applicantName": "Simran Kaur",
+    "loanType": "Personal",
+    "amount": 850000,
+    "status": "Under Review",
+    "appliedDate": "2025-01-27",
+    "creditScore": 710,
+    "assignedTo": "Neha Singh",
+    "remarks": "Employer verification pending."
+  },
+  {
+    "id": "LA-2025-0013",
+    "applicantName": "Deepak Yadav",
+    "loanType": "Home",
+    "amount": 5900000,
+    "status": "Approved",
+    "appliedDate": "2025-01-28",
+    "creditScore": 765,
+    "assignedTo": "Vikas Sharma",
+    "remarks": "Approved."
+  },
+  {
+    "id": "LA-2025-0014",
+    "applicantName": "Anjali Mishra",
+    "loanType": "Business",
+    "amount": 17000000,
+    "status": "Pending",
+    "appliedDate": "2025-01-29",
+    "creditScore": 725,
+    "assignedTo": "Rahul Menon",
+    "remarks": "GST verification pending."
+  },
+  {
+    "id": "LA-2025-0015",
+    "applicantName": "Saurabh Joshi",
+    "loanType": "Home",
+    "amount": 7800000,
+    "status": "Approved",
+    "appliedDate": "2025-01-30",
+    "creditScore": 790,
+    "assignedTo": "Anita Roy",
+    "remarks": "Ready for disbursement."
+  }
+]

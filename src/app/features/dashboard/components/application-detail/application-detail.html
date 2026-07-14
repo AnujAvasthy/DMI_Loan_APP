@@ -1,0 +1,85 @@
+<div class="drawer">
+
+    <div class="drawer-header">
+
+        <h2>Loan Details</h2>
+
+        <button
+            type="button"
+            (click)="close.emit()">
+            ✕
+        </button>
+
+    </div>
+
+    <div class="drawer-body">
+
+        <div class="field">
+            <label>Loan ID</label>
+            <span>{{ loan().id }}</span>
+        </div>
+
+        <div class="field">
+            <label>Applicant</label>
+            <span>{{ loan().applicantName }}</span>
+        </div>
+
+        <div class="field">
+            <label>Loan Type</label>
+            <span>{{ loan().loanType }}</span>
+        </div>
+
+        <div class="field">
+            <label>Loan Amount</label>
+            <span>{{ loan().amount | currency:'INR':'symbol':'1.0-0' }}</span>
+        </div>
+
+        <div class="field">
+            <label>Status</label>
+
+            <select>
+
+                <option>Pending</option>
+                <option>Under Review</option>
+                <option>Approved</option>
+                <option>Rejected</option>
+
+            </select>
+
+        </div>
+
+        <div class="field">
+            <label>Applied Date</label>
+            <span>{{ loan().appliedDate | date:'dd MMM yyyy' }}</span>
+        </div>
+
+        <div class="field">
+            <label>Credit Score</label>
+            <span>{{ loan().creditScore }}</span>
+        </div>
+
+        <div class="field">
+            <label>Assigned To</label>
+            <span>{{ loan().assignedTo }}</span>
+        </div>
+
+        <div class="field">
+            <label>Remarks</label>
+
+            <textarea rows="4">
+{{ loan().remarks }}
+            </textarea>
+
+        </div>
+
+    </div>
+
+    <div class="drawer-footer">
+
+        <button type="button">
+            Update Status
+        </button>
+
+    </div>
+
+</div>

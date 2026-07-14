@@ -1,0 +1,14 @@
+<div class="summary-grid">
+  <div class="summary-card applications">
+    <div class="title">Total Applications</div>
+    <div class="value">{{ totalApplications() }}</div>
+  </div>
+  <div class="summary-card amount">
+    <div class="title">Pipeline Amount</div>
+    <div class="value">{{ totalAmount() | currency:'INR':'symbol':'1.0-0' }}</div>
+  </div>
+  <div class="summary-card approval">
+    <div class="title">Approval Rate</div>
+    <div class="value">{{ approvalRate() }}%</div>
+  </div>
+</div>
